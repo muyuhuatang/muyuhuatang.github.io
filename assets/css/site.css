@@ -215,6 +215,12 @@ code {
 .found-grid { grid-template-columns: repeat(auto-fill, 8rem); }
 .found-grid .star-icon { width: 8rem; height: 8rem; border-radius: 1.9rem; }
 .found-grid .star-icon img { width: 5.5rem; }
+/* the description beside the tile (2026-12-06); below it on narrow screens */
+.found-row { display: flex; align-items: center; gap: 1.5rem; }
+.found-row .found-grid { flex: none; }
+.found-desc { max-width: 30rem; font-size: .9375rem; line-height: 1.6; color: var(--ink-soft); }
+.found-desc strong { font-weight: 600; color: var(--ink); }
+@media (max-width: 32rem) { .found-row { flex-direction: column; align-items: flex-start; gap: 1rem; } }
 
 /* ===================== news sidebar ===================== */
 .news { margin-top: .25rem; }
