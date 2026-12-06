@@ -211,6 +211,10 @@ code {
 .star-proj:focus-visible { outline: none; }
 .star-proj:focus-visible .star-icon { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 @media (prefers-reduced-motion: reduce) { .star-icon { transition: none; } .star-proj:hover .star-icon { transform: none; } }
+/* foundation (home, 2026-12-05): the block above Starred Projects; a tile has four times a Starred tile's area */
+.found-grid { grid-template-columns: repeat(auto-fill, 8rem); }
+.found-grid .star-icon { width: 8rem; height: 8rem; border-radius: 1.9rem; }
+.found-grid .star-icon img { width: 5.5rem; }
 
 /* ===================== news sidebar ===================== */
 .news { margin-top: .25rem; }
