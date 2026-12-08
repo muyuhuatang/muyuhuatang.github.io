@@ -218,6 +218,7 @@ code {
 /* the description beside the tile (2026-12-06); below it on narrow screens */
 .found-row { display: flex; align-items: center; gap: 1.5rem; }
 .found-row .found-grid { flex: none; }
+.found-row + .found-row { margin-top: 1.5rem; }  /* AgentIllustrator, the second project (2026-12-08) */
 .found-desc { max-width: 30rem; font-size: .9375rem; line-height: 1.6; color: var(--ink-soft); }
 .found-desc strong { font-weight: 600; color: var(--ink); }
 @media (max-width: 32rem) { .found-row { flex-direction: column; align-items: flex-start; gap: 1rem; } }

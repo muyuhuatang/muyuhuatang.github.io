@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>剖面 A</title>
+  <rect width="64" height="64" rx="14" fill="#211b35"/>
+  <path d="M8 50 26 13h12l18 37H44L32 24 20 50Z" fill="#e1d7ff"/>
+  <path d="m25 36 18-5 3 6.5-25 7Z" fill="#ff9b69"/>
+</svg>
