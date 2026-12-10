@@ -37,8 +37,8 @@
   <main class="wrap">
     <div class="page-head">
       <h1>Curriculum Vitae</h1>
-      <p>Education, platforms and tools, research impact, awards, teaching, research experience, talks, and
-      academic service, in the order of the CV. For the full publication record, see
+      <p>Education, academic service, platforms and tools, research impact, awards, teaching, research experience,
+      and talks. For the full publication record, see
       <a class="prose-link" href="../publications/index.html" style="color:var(--accent);text-decoration:underline;text-underline-offset:2px">Publications</a>.</p>
       <p class="cv-dl"><a class="cv-dl-link" href="Fan-Huang-CV.pdf">Download CV (PDF)</a></p>
     </div>
@@ -60,6 +60,70 @@
         </ul>
       </div>
 
+      <!-- Academic Service: on this page it follows Education (Fan, 2026-12-10); the PDF keeps its own order.
+           Journal Reviewer shares its row with Organized Activities / Volunteer, which moved with it. -->
+      <div class="cv-section" id="service">
+        <h2 class="subhead">Academic Service — Chairs</h2>
+        <ul class="cv-list">
+          <li><span class="lead">Session Chair</span>, EMNLP: Virtual Program Session (Topic: Interpretability and Analysis of Models for NLP). <span class="meta">2026</span></li>
+          <li><span class="lead">Session Chair</span>, IC2S2: Science of Science (AI) Parallel Talk Session. <span class="meta">2026</span></li>
+        </ul>
+      </div>
+
+      <div class="cv-section">
+        <h2 class="subhead">Academic Service — Program Committee Member</h2>
+        <ul class="chips">
+          <li class="pc">WISE 2026 <span class="role">· PC</span></li>
+          <li class="pc">IC2S2 2026 <span class="role">· PC</span></li>
+          <li class="pc">WWW 2026 Web4Good <span class="role">· PC</span></li>
+          <li class="pc">7th CySoc @ ICWSM 2026 <span class="role">· PC</span></li>
+          <li class="pc">6th CySoc @ ICWSM 2025 <span class="role">· PC</span></li>
+          <li class="pc">WebSci 2025 <span class="role">· PC</span></li>
+        </ul>
+      </div>
+
+      <div class="cv-section">
+        <h2 class="subhead">Academic Service — Conference Reviewer</h2>
+        <ul class="chips">
+          <li>ICRA 2027 <span class="role">· Reviewer</span></li>
+          <li>ICLR 2027 <span class="role">· Reviewer</span></li>
+          <li>NeurIPS 2026 <span class="role">· Reviewer</span></li>
+          <li>KDD 2026 <span class="role">· Reviewer</span></li>
+          <li>COLM 2026 <span class="role">· Reviewer</span></li>
+          <li>IUI 2026 <span class="role">· Reviewer</span></li>
+          <li>ACL Rolling Review (ARR) 2026 <span class="role">· Reviewer</span></li>
+          <li>ICWSM 2026 <span class="role">· Reviewer</span></li>
+          <li>IMX 2025 <span class="role">· Reviewer</span></li>
+          <li>ACL Rolling Review (ARR) 2025 <span class="role">· Reviewer</span></li>
+          <li>CHI 2025 <span class="role">· Reviewer</span></li>
+          <li>ICWSM 2025 <span class="role">· Reviewer</span></li>
+          <li>IDC 2025 <span class="role">· Reviewer</span></li>
+          <li>WSDM 2022 <span class="role">· Reviewer</span></li>
+        </ul>
+      </div>
+
+      <div class="cv-section">
+        <div class="cv-cols two">
+          <div>
+            <h2 class="subhead">Academic Service — Journal Reviewer</h2>
+            <ul class="cv-list">
+              <li>Social Sciences &amp; Humanities Open <span class="meta">2026</span></li>
+              <li>PeerJ Computer Science <span class="meta">2025</span></li>
+              <li>Online Social Networks and Media <span class="meta">2024–25</span></li>
+              <li>Information Processing &amp; Management <span class="meta">2024</span></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="subhead">Organized Activities / Volunteer</h2>
+            <ul class="cv-list">
+              <li>SODA Lab Research Talk: “Multimodal NLP Research Insights”, Dr. Henry Wei Han, Organizer. <span class="meta">Nov 2025</span></li>
+              <li>CNetS @ Luddy School Gathering Event, Organizer. <span class="meta">Aug 2023–Oct 2024</span></li>
+              <li>ISSI, Student Volunteer. <span class="meta">2023</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
       <!-- Platforms & Tools (was "Research Platform"; Cytolume added 2026-10-22, Founders-Sim's simulation edition
            2026-10-29 after AgentSims, same words as the CV; id kept for old links). The Cytolume entry links the live demo
            on GitHub Pages and carries the descriptive title Fan asked for. The Starred Projects (Auto-Research Monitor, the
@@ -67,7 +131,8 @@
            project, comes first (Fan, 2026-12-05);
            AgentIllustrator, the second Foundations project, follows it (Fan, 2026-12-08), then TideShape, the third
            (Fan, 2026-12-10).
-           The titles carry the links, as on the CV; the URLs are no longer written out (Fan, 2026-12-10). -->
+           The titles carry the links, as on the CV; the URLs are no longer written out (Fan, 2026-12-10).
+           TideShape's text names and links TidePrint, its news archive, as on the CV (Fan, 2026-12-10). -->
       <div class="cv-section" id="platform">
         <h2 class="subhead">Platforms &amp; Tools</h2>
         <ul class="cv-list">
@@ -76,7 +141,7 @@
           <li><span class="lead"><a href="https://agentillustrator.ai-explain.org/" target="_blank" rel="noopener">AgentIllustrator: Internal Controls of Coding Agents</a></span>
             <span class="sub">Source-grounded atlas of coding-agent internals. It traces a tool call through Claude Code, Codex CLI, and the Antigravity SDK, comparing turn control, permission gating, and session replay.</span></li>
           <li><span class="lead"><a href="https://tideshape.com/" target="_blank" rel="noopener">TideShape: Event-Driven Financial Quantitative Signal Analysis</a></span>
-            <span class="sub">Quantitative research on daily world news since 2022. Stories whose coverage surges become signals, which pre-specified, multiplicity-corrected tests check against later market moves.</span></li>
+            <span class="sub">Quantitative research on <a href="https://tideprint.tideshape.com/" target="_blank" rel="noopener">TidePrint</a>, an archive of daily world news since 2022. Stories whose coverage surges become signals, which pre-specified, multiplicity-corrected tests check against later market moves.</span></li>
           <li><span class="lead"><a href="https://agentsims.agentsnet.org/" target="_blank" rel="noopener">AgentSims: Agentic Simulations</a></span>
             <span class="sub">LLM-driven multi-agent simulation framework with persistent state and replayable histories for reproducible academic research on collective behavior. Designed to support industry scenario analysis, strategy evaluation, and risk assessment through configurable agent environments.</span></li>
           <li><span class="lead"><a href="https://founders-sim.agentsnet.org/" target="_blank" rel="noopener">Founders-Sim: Market Competition Simulation</a></span>
@@ -255,69 +320,6 @@
           <li>Participant, Summer Institute of Computational Social Science (SICSS), NUS, Singapore. <span class="meta">2022</span></li>
           <li>Co-organizer, Workshop “Introduction to NLP”, IEEE NTU Student Branch, NTU, Singapore. <span class="meta">Oct 2021</span></li>
         </ul>
-      </div>
-
-      <!-- Academic Service -->
-      <div class="cv-section" id="service">
-        <h2 class="subhead">Academic Service — Chairs</h2>
-        <ul class="cv-list">
-          <li><span class="lead">Session Chair</span>, EMNLP: Virtual Program Session (Topic: Interpretability and Analysis of Models for NLP). <span class="meta">2026</span></li>
-          <li><span class="lead">Session Chair</span>, IC2S2: Science of Science (AI) Parallel Talk Session. <span class="meta">2026</span></li>
-        </ul>
-      </div>
-
-      <div class="cv-section">
-        <h2 class="subhead">Academic Service — Program Committee Member</h2>
-        <ul class="chips">
-          <li class="pc">WISE 2026 <span class="role">· PC</span></li>
-          <li class="pc">IC2S2 2026 <span class="role">· PC</span></li>
-          <li class="pc">WWW 2026 Web4Good <span class="role">· PC</span></li>
-          <li class="pc">7th CySoc @ ICWSM 2026 <span class="role">· PC</span></li>
-          <li class="pc">6th CySoc @ ICWSM 2025 <span class="role">· PC</span></li>
-          <li class="pc">WebSci 2025 <span class="role">· PC</span></li>
-        </ul>
-      </div>
-
-      <div class="cv-section">
-        <h2 class="subhead">Academic Service — Conference Reviewer</h2>
-        <ul class="chips">
-          <li>ICRA 2027 <span class="role">· Reviewer</span></li>
-          <li>ICLR 2027 <span class="role">· Reviewer</span></li>
-          <li>NeurIPS 2026 <span class="role">· Reviewer</span></li>
-          <li>KDD 2026 <span class="role">· Reviewer</span></li>
-          <li>COLM 2026 <span class="role">· Reviewer</span></li>
-          <li>IUI 2026 <span class="role">· Reviewer</span></li>
-          <li>ACL Rolling Review (ARR) 2026 <span class="role">· Reviewer</span></li>
-          <li>ICWSM 2026 <span class="role">· Reviewer</span></li>
-          <li>IMX 2025 <span class="role">· Reviewer</span></li>
-          <li>ACL Rolling Review (ARR) 2025 <span class="role">· Reviewer</span></li>
-          <li>CHI 2025 <span class="role">· Reviewer</span></li>
-          <li>ICWSM 2025 <span class="role">· Reviewer</span></li>
-          <li>IDC 2025 <span class="role">· Reviewer</span></li>
-          <li>WSDM 2022 <span class="role">· Reviewer</span></li>
-        </ul>
-      </div>
-
-      <div class="cv-section">
-        <div class="cv-cols two">
-          <div>
-            <h2 class="subhead">Academic Service — Journal Reviewer</h2>
-            <ul class="cv-list">
-              <li>Social Sciences &amp; Humanities Open <span class="meta">2026</span></li>
-              <li>PeerJ Computer Science <span class="meta">2025</span></li>
-              <li>Online Social Networks and Media <span class="meta">2024–25</span></li>
-              <li>Information Processing &amp; Management <span class="meta">2024</span></li>
-            </ul>
-          </div>
-          <div>
-            <h2 class="subhead">Organized Activities / Volunteer</h2>
-            <ul class="cv-list">
-              <li>SODA Lab Research Talk: “Multimodal NLP Research Insights”, Dr. Henry Wei Han, Organizer. <span class="meta">Nov 2025</span></li>
-              <li>CNetS @ Luddy School Gathering Event, Organizer. <span class="meta">Aug 2023–Oct 2024</span></li>
-              <li>ISSI, Student Volunteer. <span class="meta">2023</span></li>
-            </ul>
-          </div>
-        </div>
       </div>
 
       <!-- Campus Leadership -->
