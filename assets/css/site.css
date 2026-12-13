@@ -202,6 +202,9 @@ code {
 /* starred projects (home, 2026-10-27): a grid of project icons that grows as projects are added; the first tile
    lines up with the column's left edge, and each name is centered under its icon */
 .star-grid { display: grid; grid-template-columns: repeat(auto-fill, 4rem); gap: 1.25rem 1.5rem; }
+/* Starred Projects groups (2026-12-13): Blog, Research Tools, Research Illustrations */
+.star-group { font-family: var(--font-sans); font-size: .8125rem; font-weight: 600; letter-spacing: 0; color: var(--ink-soft); margin-bottom: .75rem; }
+.star-grid + .star-group { margin-top: 1.5rem; }
 .star-proj { display: flex; flex-direction: column; align-items: center; gap: .55rem; text-align: center; }
 .star-icon { display: grid; place-items: center; width: 4rem; height: 4rem; border: 1px solid var(--rule); border-radius: .95rem; background: #ffffff; box-shadow: 0 1px 2px #0000000a; transition: border-color .15s, box-shadow .15s, transform .15s var(--ease); }
 .star-icon img { display: block; width: 2.75rem; height: auto; }

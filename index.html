@@ -190,16 +190,39 @@
           </div>
         </div>
 
-        <!-- Starred Projects (Fan, 2026-10-27): replaces the Education block, which is still on the CV page. A grid of
-             project icons that grows as projects are released: to add one, copy an <li> and put its icon in
-             assets/img/starred/. -->
+        <!-- Starred Projects (Fan, 2026-10-27): replaces the Education block, which is still on the CV page. Grids of
+             project icons that grow as projects are released: to add one, copy an <li> and put its icon in
+             assets/img/starred/. Since 2026-12-13 (Fan) in three groups, Blog, Research Tools and Research
+             Illustrations, each its own grid under an h3; AgentSims, Founders-Sim's simulation edition and
+             Cytolume moved here from the Platforms & Tools cards, which are gone from the home page (the
+             Projects page keeps their cards). -->
         <div>
           <h2 class="section-eyebrow eyebrow" id="starred-heading">Starred Projects</h2>
-          <ul class="star-grid" aria-labelledby="starred-heading">
+          <h3 class="star-group" id="starred-blog">Blog</h3>
+          <ul class="star-grid" aria-labelledby="starred-blog">
             <li>
               <a class="star-proj" href="https://papers.ai-explain.org/" target="_blank" rel="noopener">
                 <span class="star-icon"><img src="assets/img/starred/ai-explain.svg" alt="" width="40" height="12"></span>
                 <span class="star-name">AI Explain Tech Blog</span>
+              </a>
+            </li>
+          </ul>
+          <h3 class="star-group" id="starred-tools">Research Tools</h3>
+          <ul class="star-grid" aria-labelledby="starred-tools">
+            <!-- AgentSims (Fan, 2026-12-13: moved here from the home page's Platforms & Tools cards): the site's own
+                 favicon, an "A" of three linked nodes on near-black -->
+            <li>
+              <a class="star-proj" href="https://agentsims.agentsnet.org/" target="_blank" rel="noopener">
+                <span class="star-icon"><img src="assets/img/starred/agentsims.svg" alt="" width="48" height="48"></span>
+                <span class="star-name">AgentSims</span>
+              </a>
+            </li>
+            <!-- Cytolume (Fan, 2026-12-13: moved here from the home page's Platforms & Tools cards): the site's own
+                 favicon, a glowing orange cell on near-black -->
+            <li>
+              <a class="star-proj" href="https://muyuhuatang.github.io/Cytolume/" target="_blank" rel="noopener">
+                <span class="star-icon"><img src="assets/img/starred/cytolume.svg" alt="" width="48" height="48"></span>
+                <span class="star-name">Cytolume</span>
               </a>
             </li>
             <!-- Auto-Research Monitor (Fan, 2026-10-28): the graph mark from the project page's header logo -->
@@ -207,6 +230,24 @@
               <a class="star-proj" href="https://muyuhuatang.github.io/auto-research-monitor/" target="_blank" rel="noopener">
                 <span class="star-icon"><img src="assets/img/starred/auto-research-monitor.svg" alt="" width="32" height="32"></span>
                 <span class="star-name">Auto-Research Monitor</span>
+              </a>
+            </li>
+            <!-- Play Calendar (Fan, 2026-12-13): the site's own favicon, a coral calendar with three round faces -->
+            <li>
+              <a class="star-proj" href="https://playcalendar.fanhuang.org/" target="_blank" rel="noopener">
+                <span class="star-icon"><img src="assets/img/starred/playcalendar.svg" alt="" width="48" height="48"></span>
+                <span class="star-name">Play Calendar</span>
+              </a>
+            </li>
+          </ul>
+          <h3 class="star-group" id="starred-illustrations">Research Illustrations</h3>
+          <ul class="star-grid" aria-labelledby="starred-illustrations">
+            <!-- Founders-Sim, simulation edition (Fan, 2026-12-13: moved here from the home page's Platforms & Tools cards):
+                 the site's own favicon, a white "m" on blue (the game edition above has the planet mark) -->
+            <li>
+              <a class="star-proj" href="https://founders-sim.agentsnet.org/" target="_blank" rel="noopener">
+                <span class="star-icon"><img src="assets/img/starred/founders-sim-simulation.svg" alt="" width="48" height="48"></span>
+                <span class="star-name">Founders-Sim Simulation</span>
               </a>
             </li>
             <!-- Founders-Sim Game (Fan, 2026-10-29; renamed with its own mark 2026-10-30): a planet with a pennant planted on it -->
@@ -246,13 +287,6 @@
                 <span class="star-name">Netflix <span style="white-space:nowrap">C-Drama</span> Sources</span>
               </a>
             </li>
-            <!-- Play Calendar (Fan, 2026-12-13): the site's own favicon, a coral calendar with three round faces -->
-            <li>
-              <a class="star-proj" href="https://playcalendar.fanhuang.org/" target="_blank" rel="noopener">
-                <span class="star-icon"><img src="assets/img/starred/playcalendar.svg" alt="" width="48" height="48"></span>
-                <span class="star-name">Play Calendar</span>
-              </a>
-            </li>
           </ul>
         </div>
 
@@ -268,59 +302,8 @@
           </ul>
         </div>
 
-        <div>
-          <div class="sb-head">
-            <h2 class="eyebrow">Platforms &amp; Tools</h2>
-            <a class="sb-more" href="projects/index.html">All projects →</a>
-          </div>
-          <!-- AgentSims GIF (Fan, 2026-10-20; re-recorded 2026-12-10 after Fan updated the site's examples): the site's
-               own /demo replay of its default run ("US-China Trade War", Medium: 100 agents, all Claude Sonnet 5.5,
-               converged after 26 rounds), captured tick by tick in headless Chrome and cropped to the network canvas,
-               with the canvas controls hidden; the still is the last round. Scripts: docs/gif-sources/agentsims/ -->
-          <a class="side-feat sf-media" href="https://agentsims.agentsnet.org/" target="_blank" rel="noopener">
-            <picture>
-              <source srcset="assets/img/projects/agentsims-card.png" media="(prefers-reduced-motion: reduce)">
-              <img class="sf-img" src="assets/img/projects/agentsims-card.gif" width="560" height="354" loading="lazy"
-                   alt="AgentSims replaying a recorded US-China trade-war simulation: 100 LLM agents, placed closer together the more similar their statements, splitting from one camp into three over 26 rounds">
-            </picture>
-            <div>
-              <div class="sf-org">agentsims.agentsnet.org</div>
-              <div class="sf-title">AgentSims: Agentic Simulations</div>
-              <p class="sf-desc">LLM-driven multi-agent simulation framework with persistent state and replayable histories for reproducible academic research on collective behavior.</p>
-            </div>
-          </a>
-          <!-- Founders-Sim, simulation edition (Fan, 2026-10-29), with an illustrative GIF: weeks 0-50 of the site's recorded
-               replay in the Analytics page's network view, captured in headless Chrome with the five rule-based rivals
-               relabelled ALPHA, BRAVO, CHARLIE, DELTA and ECHO (the live site names them after real companies) and without
-               NOVA's "You" tag. A 560 px copy of the Projects-page GIF; the still PNG (week 20) for visitors who ask for
-               reduced motion -->
-          <a class="side-feat sf-media" href="https://founders-sim.agentsnet.org/" target="_blank" rel="noopener">
-            <picture>
-              <source srcset="assets/img/projects/founders-sim-card.png" media="(prefers-reduced-motion: reduce)">
-              <img class="sf-img" src="assets/img/projects/founders-sim-card.gif" width="560" height="381" loading="lazy"
-                   alt="Founders-Sim replaying weeks 0 to 50 of a recorded run: colored ribbons from six startups widen as word of their products spreads through communities of dots (each dot stands for 100,000 people), then show registered users, while tags mark hires and funding rounds">
-            </picture>
-            <div>
-              <div class="sf-org">founders-sim.agentsnet.org</div>
-              <div class="sf-title">Founders-Sim: Market Competition Simulation</div>
-              <p class="sf-desc">Rule-based simulation of startups vying for users in a synthetic population of 80,000 groups (100,000 people each), whose ties spread word of products. The site replays a recorded 1,000-week run.</p>
-            </div>
-          </a>
-          <!-- Cytolume card (Fan, 2026-10-20): a 560 px copy of the Projects-page GIF (0.9 MB instead of 3.8 MB);
-               the still PNG for visitors who ask for reduced motion -->
-          <a class="side-feat sf-media" href="https://muyuhuatang.github.io/Cytolume/" target="_blank" rel="noopener">
-            <picture>
-              <source srcset="assets/img/projects/cytolume-card.png" media="(prefers-reduced-motion: reduce)">
-              <img class="sf-img" src="assets/img/projects/cytolume-card.gif" width="560" height="359" loading="lazy"
-                   alt="Cytolume rotating a 3D map of synthetic cells colored by expression, beside the HRA female anatomy panel">
-            </picture>
-            <div>
-              <div class="sf-org">muyuhuatang.github.io/Cytolume</div>
-              <div class="sf-title">Cytolume: Single-Cell Maps on the GPU</div>
-              <p class="sf-desc">WebGL2 library for exploring large single-cell embeddings: UMAP, t-SNE and PCA in 2D and 3D, beside Human Reference Atlas anatomy. The live demo draws 453,251 synthetic cells.</p>
-            </div>
-          </a>
-        </div>
+        <!-- Platforms & Tools (AgentSims, Founders-Sim's simulation edition, Cytolume, with GIFs) removed 2026-12-13
+             (Fan): they are Starred Projects tiles now; the Projects page keeps their cards and GIFs. -->
 
         <div>
           <div class="sb-head">
