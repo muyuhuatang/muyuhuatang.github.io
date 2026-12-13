@@ -205,6 +205,11 @@ code {
 /* Starred Projects groups (2026-12-13): Blog, Research Tools, Research Illustrations */
 .star-group { font-family: var(--font-sans); font-size: .8125rem; font-weight: 600; letter-spacing: 0; color: var(--ink-soft); margin-bottom: .75rem; }
 .star-grid + .star-group { margin-top: 1.5rem; }
+/* Blog and Research Tools side by side (2026-12-13): each group is as wide as its tiles, and wraps on phones */
+.star-row { display: flex; flex-wrap: wrap; gap: 1.5rem; }  /* same gap as between tiles, so the columns line up with the grid below */
+.star-row .star-grid { display: flex; flex-wrap: wrap; }
+.star-row .star-grid > li { width: 4rem; }
+.star-row + .star-group { margin-top: 1.5rem; }
 .star-proj { display: flex; flex-direction: column; align-items: center; gap: .55rem; text-align: center; }
 .star-icon { display: grid; place-items: center; width: 4rem; height: 4rem; border: 1px solid var(--rule); border-radius: .95rem; background: #ffffff; box-shadow: 0 1px 2px #0000000a; transition: border-color .15s, box-shadow .15s, transform .15s var(--ease); }
 .star-icon img { display: block; width: 2.75rem; height: auto; }
