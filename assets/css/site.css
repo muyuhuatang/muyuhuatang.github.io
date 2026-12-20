@@ -149,6 +149,21 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 .btn-solid:hover { opacity: .9; }
 .btn-outline { border: 1px solid var(--rule); color: var(--ink-soft); }
 .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+/* Portfolio button (Fan, 2026-12-20): a colourful ring that turns slowly round it, with a soft violet/cyan glow.
+   The same size as the other buttons (a 2px ring, so 1px less padding). Where @property is unsupported the ring
+   stays still; with reduced motion it does not turn. */
+@property --ring-angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+.btn-ring {
+  border: 2px solid transparent; padding: calc(.55rem - 1px) calc(1rem - 1px); color: var(--ink);
+  background:
+    linear-gradient(var(--paper), var(--paper)) padding-box,
+    conic-gradient(from var(--ring-angle), #6366f1, #a855f7, #ec4899, #f59e0b, #06b6d4, #0ea5e9, #6366f1) border-box;
+  box-shadow: -4px 0 14px -4px #a855f799, 4px 0 14px -4px #06b6d499;
+  animation: ring-turn 6s linear infinite;
+}
+.btn-ring:hover { color: var(--accent); box-shadow: -5px 0 18px -3px #a855f7b3, 5px 0 18px -3px #06b6d4b3; }
+@keyframes ring-turn { to { --ring-angle: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .btn-ring { animation: none; } }
 
 .hero-photo {
   justify-self: center;
@@ -202,7 +217,8 @@ code {
 /* starred projects (home, 2026-10-27): a grid of project icons that grows as projects are added; the first tile
    lines up with the column's left edge, and each name is centered under its icon */
 .star-grid { display: grid; grid-template-columns: repeat(auto-fill, 4rem); gap: 1.25rem 1.5rem; }
-/* Starred Projects groups (2026-12-13): Blog, Research Tools, Research Illustrations */
+/* Starred Projects groups (2026-12-13): Blog, Research Tools, Research Illustrations; Productivity (2026-12-14);
+   Games (2026-12-20) */
 .star-group { font-family: var(--font-sans); font-size: .8125rem; font-weight: 600; letter-spacing: 0; color: var(--ink-soft); margin-bottom: .75rem; }
 .star-grid + .star-group { margin-top: 1.5rem; }
 /* Blog and Research Tools side by side (2026-12-13): each group is as wide as its tiles, and wraps on phones */
@@ -210,6 +226,7 @@ code {
 .star-row .star-grid { display: flex; flex-wrap: wrap; }
 .star-row .star-grid > li { width: 4rem; }
 .star-row + .star-group { margin-top: 1.5rem; }
+.star-row + .star-row { margin-top: 1.5rem; }  /* Research Illustrations | Games below the first row (2026-12-20) */
 .star-proj { display: flex; flex-direction: column; align-items: center; gap: .55rem; text-align: center; }
 .star-icon { display: grid; place-items: center; width: 4rem; height: 4rem; border: 1px solid var(--rule); border-radius: .95rem; background: #ffffff; box-shadow: 0 1px 2px #0000000a; transition: border-color .15s, box-shadow .15s, transform .15s var(--ease); }
 .star-icon img { display: block; width: 2.75rem; height: auto; }

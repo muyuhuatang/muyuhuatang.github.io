@@ -54,7 +54,8 @@
             <a class="btn btn-outline" href="https://papers.ai-explain.org/" target="_blank" rel="noopener">Tech Blog</a>
             <!-- Portfolio Website (Fan, 2026-12-19; 「作品集网页」 on the Chinese CVs). The button says just "Portfolio", as
                  Tech Blog does for the AI Explain Tech Blog: the full name wrapped onto a row of its own at desktop width. -->
-            <a class="btn btn-outline" href="https://fanhuang.org/" target="_blank" rel="noopener">Portfolio</a>
+            <!-- Since 2026-12-20 (Fan) it has a colourful ring highlight: .btn-ring in site.css -->
+            <a class="btn btn-ring" href="https://fanhuang.org/" target="_blank" rel="noopener">Portfolio</a>
           </div>
         </div>
         <div class="hero-photo">
@@ -220,7 +221,8 @@
         <div>
           <h2 class="section-eyebrow eyebrow" id="starred-heading">Starred Projects</h2>
           <!-- Blog and Research Tools share one row (Fan, 2026-12-13), and Productivity (Play Calendar) joins it next
-               to Research Tools (Fan, 2026-12-14); Research Illustrations is below -->
+               to Research Tools (Fan, 2026-12-14). Below, Research Illustrations and Games (Founders-Sim Game and
+               Friends Homeland, moved out of Research Illustrations; Fan, 2026-12-20) share a second row. -->
           <div class="star-row">
             <div>
             <h3 class="star-group" id="starred-blog">Blog</h3>
@@ -282,62 +284,71 @@
             </ul>
             </div>
           </div>
-          <h3 class="star-group" id="starred-illustrations">Research Illustrations</h3>
-          <ul class="star-grid" aria-labelledby="starred-illustrations">
-            <!-- Founders-Sim, simulation edition (Fan, 2026-12-13: moved here from the home page's Platforms & Tools cards):
-                 the site's own favicon, a white "m" on blue (the game edition above has the planet mark) -->
-            <li>
-              <a class="star-proj" href="https://founders-sim.agentsnet.org/" target="_blank" rel="noopener">
-                <span class="star-icon"><img src="assets/img/starred/founders-sim-simulation.svg" alt="" width="48" height="48"></span>
-                <span class="star-name">Founders-Sim Simulation</span>
-              </a>
-            </li>
-            <!-- Founders-Sim Game (Fan, 2026-10-29; renamed with its own mark 2026-10-30): a planet with a pennant planted on it -->
-            <li>
-              <a class="star-proj" href="https://founders-game.agentsnet.org/" target="_blank" rel="noopener">
-                <span class="star-icon"><img src="assets/img/starred/founders-sim-game.svg" alt="" width="48" height="48"></span>
-                <span class="star-name">Founders-Sim Game</span>
-              </a>
-            </li>
-            <!-- Investor-Sim (Fan, 2026-10-30): the site's own favicon, a black terminal with an orange bar and three cyan dots -->
-            <li>
-              <a class="star-proj" href="https://investor-sim.agentsnet.org/" target="_blank" rel="noopener">
-                <span class="star-icon"><img src="assets/img/starred/investor-sim.svg" alt="" width="48" height="48"></span>
-                <span class="star-name">Investor-Sim</span>
-              </a>
-            </li>
-            <!-- Friends Homeland (Fan, 2026-11-02): the site's own favicon, a house with a leaf on a cream tile -->
-            <li>
-              <a class="star-proj" href="https://friends-homeland.agentsnet.org/" target="_blank" rel="noopener">
-                <span class="star-icon"><img src="assets/img/starred/friends-homeland.svg" alt="" width="48" height="48"></span>
-                <span class="star-name">Friends Homeland</span>
-              </a>
-            </li>
-            <!-- OpenGallery (Fan, 2026-11-03): a new mark, a tilted galaxy of embedding points in a faint gallery frame,
-                 in the colours of the site's own favicon -->
-            <li>
-              <a class="star-proj" href="https://opengallery.ai-explain.org/" target="_blank" rel="noopener">
-                <span class="star-icon"><img src="assets/img/starred/opengallery.svg" alt="" width="48" height="48"></span>
-                <span class="star-name">Open<wbr>Gallery</span>
-              </a>
-            </li>
-            <!-- Netflix C-Drama Sources (Fan, 2026-12-12): the site's own favicon, three rising bars (two crimson, one
-                 white) on navy, redrawn at 48 px with rounded corners -->
-            <li>
-              <a class="star-proj" href="https://cdrama-netflix.fanhuang.org/" target="_blank" rel="noopener">
-                <span class="star-icon"><img src="assets/img/starred/cdrama-netflix.svg" alt="" width="48" height="48"></span>
-                <span class="star-name">Netflix <span style="white-space:nowrap">C-Drama</span> Sources</span>
-              </a>
-            </li>
-            <!-- LLM Data & Training (Fan, 2026-12-14): ai-explain.org, a survey of LLM data synthesis and post-training
-                 with a roadmap and a playbook; the site's own favicon, an "AI" mark on near-black -->
-            <li>
-              <a class="star-proj" href="https://ai-explain.org/" target="_blank" rel="noopener">
-                <span class="star-icon"><img src="assets/img/starred/ai-explain-survey.svg" alt="" width="48" height="48"></span>
-                <span class="star-name">LLM Data &amp; Training</span>
-              </a>
-            </li>
-          </ul>
+          <div class="star-row">
+            <div>
+            <h3 class="star-group" id="starred-illustrations">Research Illustrations</h3>
+            <ul class="star-grid" aria-labelledby="starred-illustrations">
+              <!-- Founders-Sim, simulation edition (Fan, 2026-12-13: moved here from the home page's Platforms & Tools cards):
+                   the site's own favicon, a white "m" on blue (the game edition, in Games, has the planet mark) -->
+              <li>
+                <a class="star-proj" href="https://founders-sim.agentsnet.org/" target="_blank" rel="noopener">
+                  <span class="star-icon"><img src="assets/img/starred/founders-sim-simulation.svg" alt="" width="48" height="48"></span>
+                  <span class="star-name">Founders-Sim Simulation</span>
+                </a>
+              </li>
+              <!-- Investor-Sim (Fan, 2026-10-30): the site's own favicon, a black terminal with an orange bar and three cyan dots -->
+              <li>
+                <a class="star-proj" href="https://investor-sim.agentsnet.org/" target="_blank" rel="noopener">
+                  <span class="star-icon"><img src="assets/img/starred/investor-sim.svg" alt="" width="48" height="48"></span>
+                  <span class="star-name">Investor-Sim</span>
+                </a>
+              </li>
+              <!-- OpenGallery (Fan, 2026-11-03): a new mark, a tilted galaxy of embedding points in a faint gallery frame,
+                   in the colours of the site's own favicon -->
+              <li>
+                <a class="star-proj" href="https://opengallery.ai-explain.org/" target="_blank" rel="noopener">
+                  <span class="star-icon"><img src="assets/img/starred/opengallery.svg" alt="" width="48" height="48"></span>
+                  <span class="star-name">Open<wbr>Gallery</span>
+                </a>
+              </li>
+              <!-- Netflix C-Drama Sources (Fan, 2026-12-12): the site's own favicon, three rising bars (two crimson, one
+                   white) on navy, redrawn at 48 px with rounded corners -->
+              <li>
+                <a class="star-proj" href="https://cdrama-netflix.fanhuang.org/" target="_blank" rel="noopener">
+                  <span class="star-icon"><img src="assets/img/starred/cdrama-netflix.svg" alt="" width="48" height="48"></span>
+                  <span class="star-name">Netflix <span style="white-space:nowrap">C-Drama</span> Sources</span>
+                </a>
+              </li>
+              <!-- LLM Data & Training (Fan, 2026-12-14): ai-explain.org, a survey of LLM data synthesis and post-training
+                   with a roadmap and a playbook; the site's own favicon, an "AI" mark on near-black -->
+              <li>
+                <a class="star-proj" href="https://ai-explain.org/" target="_blank" rel="noopener">
+                  <span class="star-icon"><img src="assets/img/starred/ai-explain-survey.svg" alt="" width="48" height="48"></span>
+                  <span class="star-name">LLM Data &amp; Training</span>
+                </a>
+              </li>
+            </ul>
+            </div>
+            <div>
+            <h3 class="star-group" id="starred-games">Games</h3>
+            <ul class="star-grid" aria-labelledby="starred-games">
+              <!-- Founders-Sim Game (Fan, 2026-10-29; renamed with its own mark 2026-10-30; in Games since 2026-12-20): a planet with a pennant planted on it -->
+              <li>
+                <a class="star-proj" href="https://founders-game.agentsnet.org/" target="_blank" rel="noopener">
+                  <span class="star-icon"><img src="assets/img/starred/founders-sim-game.svg" alt="" width="48" height="48"></span>
+                  <span class="star-name">Founders-Sim Game</span>
+                </a>
+              </li>
+              <!-- Friends Homeland (Fan, 2026-11-02; in Games since 2026-12-20): the site's own favicon, a house with a leaf on a cream tile -->
+              <li>
+                <a class="star-proj" href="https://friends-homeland.agentsnet.org/" target="_blank" rel="noopener">
+                  <span class="star-icon"><img src="assets/img/starred/friends-homeland.svg" alt="" width="48" height="48"></span>
+                  <span class="star-name">Friends Homeland</span>
+                </a>
+              </li>
+            </ul>
+            </div>
+          </div>
         </div>
 
         <div class="side-highlight">
