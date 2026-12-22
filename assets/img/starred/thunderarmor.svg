@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+  <!-- The ThunderArmor mark: the icon https://fanhuang.org/ shows for it (read 2026-12-22; the game
+       has no favicon), unchanged: a lightning bolt inside two dashed rings on navy -->
+  <title>ThunderArmor</title>
+  <circle cx='50' cy='50' r='48' fill='#060D22'/><circle cx='50' cy='50' r='42' fill='none' stroke='#9FB7CF' stroke-width='7' stroke-dasharray='23 3.4'/><circle cx='50' cy='50' r='30' fill='none' stroke='#5FF4FF' stroke-width='4' stroke-dasharray='25 6.4'/><path d='M50 22 L43 43 L51 43 L45 64 L58 39 L50.5 39 L56 22 Z' fill='#5FD6FF'/></svg>
