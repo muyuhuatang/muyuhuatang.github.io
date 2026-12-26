@@ -222,8 +222,8 @@ code {
 .star-group { font-family: var(--font-sans); font-size: .8125rem; font-weight: 600; letter-spacing: 0; color: var(--ink-soft); margin-bottom: .75rem; }
 .star-grid + .star-group { margin-top: 1.5rem; }
 /* Blog and Research Tools side by side (2026-12-13): each group is as wide as its tiles, and wraps on phones */
-.star-row { display: flex; flex-wrap: wrap; gap: 1.5rem; }  /* same gap as between tiles, so the columns line up with the grid below */
-.star-row .star-grid { display: flex; flex-wrap: wrap; }
+.star-row { display: flex; flex-wrap: wrap; gap: 1.125rem; }  /* same gap as between tiles, so the columns line up row to row */
+.star-row .star-grid { display: flex; flex-wrap: wrap; column-gap: 1.125rem; }  /* 18px (Fan, 2026-12-26): 8 tiles + 7 gaps = 638px, so Research Illustrations | Games fit the 640px column */
 .star-row .star-grid > li { width: 4rem; }
 .star-row + .star-group { margin-top: 1.5rem; }
 .star-row + .star-row { margin-top: 1.5rem; }  /* Research Illustrations | Games below the first row (2026-12-20) */
